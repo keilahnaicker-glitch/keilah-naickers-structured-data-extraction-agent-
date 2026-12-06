@@ -1,0 +1,6 @@
+{
+  "name": "H9loop Structured Data Extraction AI Agent",
+  "description": "Supplier invoice extraction, deterministic validation, human review routing, and Google Sheets pipeline for H9loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

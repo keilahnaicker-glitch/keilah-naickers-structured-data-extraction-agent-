@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+secrets/
+checks/exports/
+output/
+__pycache__/
+*.pyc
